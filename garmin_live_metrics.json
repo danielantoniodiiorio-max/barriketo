@@ -1163,5 +1163,23 @@
     "last_sent_pasos": 8412,
     "last_sent_calQuem": 1708,
     "last_sent_fuerzaMin": 47.4
+  },
+  "30/12": {
+    "action": "sync_garmin",
+    "token": "barriketo_secure_2026",
+    "fecha": "2026-12-30",
+    "pasos": 0,
+    "minInt": 0,
+    "fcRep": 0,
+    "calAct": 0,
+    "calRep": 0,
+    "calQuem": 0,
+    "pisos": 0,
+    "fuerzaMin": 0.0,
+    "calFuerza": 0.0,
+    "glucogeno": 0.0,
+    "last_sent_pasos": 0,
+    "last_sent_calQuem": 0,
+    "last_sent_fuerzaMin": 0
   }
 }
